@@ -1,0 +1,23 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Shape: Subtle Rounded Square with a touch of luxury -->
+  <rect width="100" height="100" rx="20" fill="#FFFFFF"/>
+  
+  <!-- The "N" Logomark -->
+  <!-- Main structural Serif N -->
+  <path d="M28 25V75H38V42L62 75H72V25H62V58L38 25H28Z" fill="#0A3B2C"/>
+  
+  <!-- The "Estriada" (Striations) on the left pillar -->
+  <rect x="28" y="30" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="35" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="40" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="45" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="50" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="55" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="60" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="65" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+  <rect x="28" y="70" width="10" height="2" fill="#FFFFFF" opacity="0.3"/>
+
+  <!-- Subtle Gold Accent on the serif tips (Luxury detail) -->
+  <path d="M28 25H40L38 28H28V25Z" fill="#C5A059"/>
+  <path d="M60 75H72L70 72H60V75Z" fill="#C5A059"/>
+</svg>
