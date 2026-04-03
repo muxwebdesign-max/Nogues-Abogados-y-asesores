@@ -1,4 +1,6 @@
 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Simplified N for Favicon -->
-  <path d="M6 5V27H11V14.5L21 27H26V5H21V17.5L11 5H6Z" fill="#0A3B2C"/>
+  <!-- Elegant Emerald Background -->
+  <rect width="32" height="32" rx="6" fill="#0A3B2C"/>
+  <!-- Serif "N" in white -->
+  <path d="M10 24V8H12.5L20 18.5V8H22V24H19.5L12 13.5V24H10Z" fill="white"/>
 </svg>
