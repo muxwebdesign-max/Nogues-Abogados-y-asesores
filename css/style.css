@@ -523,123 +523,31 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .hero-stats {
   display: flex;
   align-items: center;
-  gap: 0;
+  gap: 32px;
   opacity: 0;
   animation: fadeInUp 0.8s ease 1.8s forwards;
-  background: rgba(15, 17, 21, 0.45);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255,255,255,0.07);
-  border-radius: var(--radius-md);
-  padding: 20px 32px;
-  width: fit-content;
 }
 
-.stat-item { 
-  text-align: left;
-  padding: 0 28px;
-}
-.stat-item:first-child { padding-left: 0; }
-.stat-item:last-child  { padding-right: 0; }
-
+.stat-item { text-align: left; }
 .stat-number {
   display: block;
   font-family: var(--font-serif);
-  font-size: 1.9rem;
+  font-size: 1.8rem;
   font-weight: 700;
   color: var(--color-white);
   letter-spacing: -0.02em;
-  line-height: 1.1;
 }
-
-.stat-number--gold {
-  background: linear-gradient(135deg, #E8C97A 0%, #C9A84C 50%, #A07830 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.stat-star {
-  font-size: 1.1rem;
-  margin-left: 2px;
-}
-
 .stat-label {
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   color: var(--color-silver);
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  margin-top: 4px;
-  display: block;
-  opacity: 0.75;
+  letter-spacing: 0.08em;
 }
 .stat-divider {
   width: 1px;
-  height: 44px;
-  background: linear-gradient(to bottom, transparent, rgba(201,168,76,0.25), transparent);
-  flex-shrink: 0;
-}
-
-/* Scroll indicator — elegant mouse */
-.hero-scroll-indicator {
-  position: absolute;
-  bottom: 40px;
-  right: clamp(48px, 5vw, 80px);
-  left: auto;
-  transform: none;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  opacity: 0;
-  animation: fadeInUp 0.8s ease 2.2s forwards;
-  text-decoration: none;
-  transition: opacity var(--transition-fast);
-}
-.hero-scroll-indicator:hover { opacity: 0.7; }
-
-/* Mouse body */
-.scroll-mouse {
-  width: 26px;
   height: 40px;
-  border: 1.5px solid rgba(201, 168, 76, 0.55);
-  border-radius: 13px;
-  position: relative;
-  display: flex;
-  justify-content: center;
-  padding-top: 7px;
-  background: rgba(201,168,76,0.04);
-  transition: border-color var(--transition-fast);
+  background: rgba(255,255,255,0.12);
 }
-.hero-scroll-indicator:hover .scroll-mouse { border-color: rgba(201,168,76,0.9); }
-
-/* Scroll wheel inside mouse */
-.scroll-wheel {
-  width: 3px;
-  height: 8px;
-  background: linear-gradient(to bottom, #E8C97A, #C9A84C);
-  border-radius: 3px;
-  animation: scrollWheelDrop 1.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
-}
-
-@keyframes scrollWheelDrop {
-  0%   { opacity: 1; transform: translateY(0); }
-  60%  { opacity: 0; transform: translateY(10px); }
-  61%  { opacity: 0; transform: translateY(-2px); }
-  100% { opacity: 1; transform: translateY(0); }
-}
-
-.scroll-text {
-  font-family: var(--font-sans);
-  font-size: 0.6rem;
-  letter-spacing: 0.22em;
-  color: rgba(201,168,76,0.65);
-  text-transform: uppercase;
-  transition: color var(--transition-fast);
-}
-.hero-scroll-indicator:hover .scroll-text { color: rgba(201,168,76,1); }
-
 
 /* ═══════════════════════════════════════════════════════════
    MARQUEE
@@ -862,7 +770,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0; /* Tight stack */
+  gap: 0;
   padding-top: 2px;
 }
 .ring-value { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 700; color: var(--color-white); line-height: 1; }
